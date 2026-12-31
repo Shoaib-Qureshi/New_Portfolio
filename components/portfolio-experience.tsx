@@ -919,7 +919,6 @@ function AboutSection({
             >
               <AnimatedShine />
               <Icon className="mb-8 size-5 text-[var(--accent)]" />
-              <div className="text-[10px] uppercase tracking-[0.2em] text-white/36">{item.period}</div>
               <h3 className="mt-3 text-xl font-light tracking-[-0.03em] text-white">{item.title}</h3>
               <div className="mt-1 text-sm text-[var(--accent)]">{item.place}</div>
               <p className="mt-5 text-sm leading-7 text-white/48">{item.detail}</p>
